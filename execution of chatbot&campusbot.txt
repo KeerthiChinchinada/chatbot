@@ -1,0 +1,23 @@
+#chatbot
+
+open in other cmd
+ollama run nomic-embed-text
+ollama run llama3.2:1b
+
+
+open in another cmd
+python -m pip install Flask Flask-SQLAlchemy faiss-cpu numpy requests pypdf
+
+
+and then python main.py
+
+
+
+
+
+
+#campusbot
+cd desktop
+cd campusbot
+python make_pdf.py
+streamlit run app.py
